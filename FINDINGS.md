@@ -68,6 +68,8 @@ Sentence embeddings found clearer topics than bag-of-words, and MPNet had the mo
 | MPNet | 0.034 | 0.72 |
 | BGE | 0.025 | 0.73 |
 
+*Numbers come from the 2026-12-02 run. The clean re-run saved in `NextExperiments.ipynb` agrees within 0.01 for SVD and every embedding model. Bag-of-words moves more (silhouette 0.011, stability 0.60, mood 0.10), because its clusters change from run to run.*
+
 Silhouette stays under 0.06 for every method, so reviews don't form sharply separated groups however we represent them. That's why we picked the model on topic signal and readability instead.
 
 ## Finding 2: different reviewer types write about different things

@@ -1,0 +1,6 @@
+embeddings/
+.ipynb_checkpoints/
+.idea/
+.venv/
+__pycache__/
+.DS_Store
