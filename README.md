@@ -33,4 +33,4 @@ pip install sentence-transformers wordllama   # only for NextExperiments.ipynb
 
 scikit-learn is used only for the stop-word list, the simulated-data generator and scoring (ARI, NMI); all clustering is our own code.
 
-`NextExperiments.ipynb` caches embeddings in `embeddings/*.npy` (about 72 MB, not committed). If that folder is missing the notebook computes them, which takes a few minutes on a Colab GPU but can be very slow on a laptop CPU. Ask a teammate for `embeddings.zip` and unzip it in the repo root to skip that step.
+`NextExperiments.ipynb` loads precomputed embeddings from `embeddings/*.npy` (about 72 MB, committed so nobody has to recompute them). If that folder is missing the notebook computes them, which takes a few minutes on a Colab GPU but can be very slow on a laptop CPU.
